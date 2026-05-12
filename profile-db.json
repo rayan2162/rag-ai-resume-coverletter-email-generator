@@ -1,0 +1,440 @@
+{
+  "personalInfo": {
+    "name": "Rayanul Kader Chowdhury Abid",
+    "email": "2162.rayanul.kader.chowdhury@gmail.com",
+    "phone": "+8801641309424",
+    "location": "Chittagong, Bangladesh",
+    "address": "Nirvana R/A, Goni Bekary Circle, Chittagong",
+    "linkedin": "https://linkedin.com/in/rayanul-kader-chowdhury",
+    "github": "https://github.com/rayan2162",
+    "portfolio": "",
+    "currentRole": "Software Development Trainee",
+    "targetRoles": [
+      "Full Stack Developer",
+      "Backend Developer",
+      "Software Engineer",
+      "Python Developer",
+      "Laravel Developer",
+      "AI-integrated Application Developer"
+    ]
+  },
+  "professionalSummary": {
+    "general": "Highly motivated Software Engineer with strong expertise in full-stack development and AI-driven systems, specializing in scalable web applications and intelligent backend services. Experienced in building enterprise-grade ERP modules, RESTful architectures, and machine learning integrations. Adept at leveraging Python and its versatile libraries to engineer custom utilities that solve practical, day-to-day challenges. Passionate about automating workflows and delivering standalone applications that drive immediate, tangible value for users. Proven ability to deliver efficient, production-ready solutions that enhance system performance and streamline organizational workflows.",
+    "backendFocused": "Results-driven Backend and Full Stack Software Engineer experienced in designing scalable RESTful APIs, ERP systems, and AI-integrated applications using Laravel, FastAPI, Node.js, and MySQL. Strong understanding of backend architecture, API optimization, and production-grade system development.",
+    "pythonFocused": "Python-focused Software Engineer experienced in building automation tools, AI-integrated systems, utility applications, and REST APIs using FastAPI and Python libraries. Passionate about workflow automation, standalone application development, and practical engineering solutions."
+  },
+  "skills": {
+    "languages": [
+      {
+        "name": "JavaScript",
+        "level": "Advanced",
+        "years": 2,
+        "domains": [
+          "Full Stack Development",
+          "Frontend Development",
+          "REST API Integration"
+        ]
+      },
+      {
+        "name": "PHP",
+        "level": "Advanced",
+        "years": 2,
+        "domains": [
+          "Laravel Development",
+          "Backend Systems",
+          "Web Applications"
+        ]
+      },
+      {
+        "name": "Python",
+        "level": "Advanced",
+        "years": 2,
+        "domains": [
+          "Automation",
+          "AI Applications",
+          "REST APIs",
+          "Utility Applications"
+        ]
+      },
+      {
+        "name": "C++",
+        "level": "Intermediate",
+        "years": 1,
+        "domains": [
+          "Problem Solving",
+          "Academic Projects"
+        ]
+      }
+    ],
+    "frontend": [
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "Tailwind CSS",
+      "React.js",
+      "Blade",
+      "Figma"
+    ],
+    "backend": [
+      "Laravel",
+      "Express.js",
+      "FastAPI",
+      "Node.js",
+      "REST API Development",
+      "JWT Authentication",
+      "Axios",
+      "Postman"
+    ],
+    "databases": [
+      "MySQL"
+    ],
+    "pythonLibraries": [
+      "Tkinter",
+      "cryptography (Fernet)",
+      "pillow-heif",
+      "pyheif",
+      "yt-dlp",
+      "PyInstaller"
+    ],
+    "devopsAndTools": [
+      "Docker",
+      "Linux",
+      "Debian",
+      "Arch Linux",
+      "Nginx",
+      "cPanel",
+      "Git",
+      "GitHub",
+      "Bash",
+      "ClickUp",
+      "Jupyter Notebook",
+      "FFmpeg"
+    ],
+    "softSkills": [
+      "Communication",
+      "Leadership",
+      "Teamwork",
+      "Problem Solving",
+      "Project Coordination",
+      "Mentoring",
+      "Adaptability",
+      "Time Management"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Premier University Chittagong",
+      "department": "IT Department - Software Section",
+      "role": "Software Development Trainee",
+      "employmentType": "Trainee",
+      "duration": "Dec 2025 - Jun 2026",
+      "status": "Running",
+      "location": "Chittagong, Bangladesh",
+      "responsibilities": [
+        "Contributed to the development of a comprehensive university ERP system.",
+        "Engineered Session Management System and Student Information System modules.",
+        "Developed CO-PO based Exam Marks System and Transcript Generation System.",
+        "Collaborated with backend engineers to optimize REST API structures.",
+        "Resolved JSON inconsistencies and improved data integrity.",
+        "Optimized API communication and reduced payload sizes.",
+        "Participated in sprint planning and task management using ClickUp.",
+        "Used Git and Postman following industry-standard development practices."
+      ],
+      "technologies": [
+        "JavaScript",
+        "React.js",
+        "Axios",
+        "JWT",
+        "Bootstrap",
+        "Tailwind CSS",
+        "Postman",
+        "Git",
+        "GitHub",
+        "ClickUp"
+      ],
+      "bestFor": [
+        "Full Stack Jobs",
+        "Frontend Jobs",
+        "ERP Development Roles",
+        "React.js Roles",
+        "Software Engineering Roles"
+      ]
+    },
+    {
+      "company": "24th International Mathematics Conference",
+      "organization": "Bangladesh Mathematical Society & University of Chittagong",
+      "role": "Web Developer (Contract-Based)",
+      "employmentType": "Contract",
+      "duration": "Jul 2025 - Dec 2025",
+      "location": "Chittagong, Bangladesh",
+      "responsibilities": [
+        "Developed a production-grade conference management platform.",
+        "Implemented pre-registration and paper submission systems.",
+        "Built participant registration workflows.",
+        "Created secure ticketing and payment verification systems.",
+        "Designed an admin dashboard for paper and participant management.",
+        "Exported participant data and approval systems.",
+        "Provided real-time technical support during live operations."
+      ],
+      "technologies": [
+        "Laravel 10",
+        "Bootstrap",
+        "LaravelUI",
+        "DomPDF",
+        "cPanel"
+      ],
+      "impact": [
+        "Used by 500+ participants and teams.",
+        "Improved participant onboarding workflow.",
+        "Enhanced operational efficiency for conference organizers."
+      ],
+      "bestFor": [
+        "Laravel Jobs",
+        "PHP Roles",
+        "Full Stack Roles",
+        "Admin Dashboard Development",
+        "Web Application Roles"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "File Encryptor & Decryptor App",
+      "category": "Python Utility Application",
+      "description": "Developed a secure GUI-based desktop application for file encryption and decryption using Python and Tkinter.",
+      "technologies": [
+        "Python",
+        "Tkinter",
+        "cryptography",
+        "Fernet",
+        "PyInstaller"
+      ],
+      "highlights": [
+        "Implemented symmetric encryption using Fernet.",
+        "Created a user-friendly GUI experience.",
+        "Packaged application into standalone executable.",
+        "Eliminated dependency requirements for end-users."
+      ],
+      "github": "https://github.com/rayan2162/file-encryptor-decryptor-app",
+      "bestFor": [
+        "Python Jobs",
+        "Automation Roles",
+        "Desktop Application Roles",
+        "Utility Software Development"
+      ]
+    },
+    {
+      "title": "Cinema Palace - AI Movie Recommendation Website",
+      "category": "AI-integrated Full Stack Application",
+      "description": "Built a modular AI-powered movie recommendation platform integrating Laravel backend services with intelligent recommendation APIs.",
+      "technologies": [
+        "Laravel",
+        "Tailwind CSS",
+        "REST API",
+        "OMDB API",
+        "PHP"
+      ],
+      "highlights": [
+        "Integrated AI Movie Recommendation API.",
+        "Implemented session-based preference tracking.",
+        "Used OMDB API for real-time movie search.",
+        "Designed REST-based communication between services.",
+        "Developed responsive UI using Tailwind CSS."
+      ],
+      "github": "https://github.com/rayan2162/Cinema_Palace_Movie_Recommendation_System",
+      "bestFor": [
+        "Laravel Jobs",
+        "Full Stack Jobs",
+        "AI-integrated Roles",
+        "REST API Roles"
+      ]
+    },
+    {
+      "title": "AI Movie Recommendation System API",
+      "category": "Machine Learning REST API",
+      "description": "Developed a high-performance FastAPI backend for content-based movie recommendation using machine learning techniques.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Machine Learning",
+        "TF-IDF",
+        "Cosine Similarity",
+        "REST API"
+      ],
+      "highlights": [
+        "Implemented genre-based recommendation engine.",
+        "Applied TF-IDF and cosine similarity algorithms.",
+        "Designed fallback recommendation logic.",
+        "Enabled efficient frontend integration with CORS support.",
+        "Built scalable and lightweight REST API endpoints."
+      ],
+      "github": "https://github.com/rayan2162/Ai_Movie_Recommendation_API",
+      "bestFor": [
+        "Python Roles",
+        "FastAPI Jobs",
+        "AI/ML Roles",
+        "Backend Development Roles"
+      ]
+    },
+    {
+      "title": "HEIF to JPEG Image Converter",
+      "category": "Python Image Processing Utility",
+      "description": "Built a Google Colab-based image conversion utility for HEIF to JPEG transformation.",
+      "technologies": [
+        "Python",
+        "Google Colab",
+        "pillow-heif",
+        "pyheif"
+      ],
+      "highlights": [
+        "Enabled HEIF image upload and conversion.",
+        "Maintained high-quality image output.",
+        "Automated image processing workflow."
+      ],
+      "github": "https://github.com/rayan2162/heif_to_jpg_image_converter",
+      "bestFor": [
+        "Python Roles",
+        "Automation Jobs",
+        "Utility Tool Development"
+      ]
+    },
+    {
+      "title": "YouTube MP3 Audio Downloader",
+      "category": "Automation Utility",
+      "description": "Created a Jupyter Notebook utility for downloading and converting YouTube audio into high-quality MP3 format.",
+      "technologies": [
+        "Python",
+        "yt-dlp",
+        "FFmpeg",
+        "Jupyter Notebook"
+      ],
+      "highlights": [
+        "Downloaded best available audio streams.",
+        "Integrated FFmpeg for MP3 conversion.",
+        "Generated 320kbps MP3 outputs."
+      ],
+      "github": "https://github.com/rayan2162/mp3-download-from-youtube",
+      "bestFor": [
+        "Python Jobs",
+        "Automation Roles",
+        "Utility Development"
+      ]
+    },
+    {
+      "title": "Smart Farmer Assistant App",
+      "category": "Full Stack Management System",
+      "description": "Developed a role-based agricultural management platform with integrated weather and email systems.",
+      "technologies": [
+        "Laravel",
+        "Bootstrap",
+        "SMTP",
+        "REST API"
+      ],
+      "highlights": [
+        "Implemented modules for crops and livestock management.",
+        "Built agroforestry and equipment tracking systems.",
+        "Integrated real-time weather API.",
+        "Designed admin-controlled user approval workflow.",
+        "Integrated email notification systems."
+      ],
+      "github": "https://github.com/rayan2162/smart_farmer_assistance_app",
+      "bestFor": [
+        "Laravel Jobs",
+        "PHP Roles",
+        "Management System Development",
+        "Full Stack Jobs"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "1st Position - IT Quiz",
+      "organization": "Premier University IT Fest 2024",
+      "description": "Achieved top position in senior category among 5th-8th semester students.",
+      "type": "Competition",
+      "certificate": "https://drive.google.com/file/d/1qGd1fpCP1_nO6rXd9cPyJW-5OhbQp2W6/view"
+    },
+    {
+      "title": "Final Round (Top 30 Teams) - Televerse 1.0 Hackathon",
+      "organization": "CUET",
+      "description": "Ranked 9th nationwide in an 8-hour hackathon focused on microservice architecture and DevOps.",
+      "type": "Hackathon",
+      "highlights": [
+        "Built complete microservice-based system.",
+        "Worked with Docker and CI/CD practices.",
+        "Collaborated under intensive time constraints."
+      ],
+      "certificate": "https://drive.google.com/file/d/1SrjPGaURrY1or7tlsrWQsXsNvXjkZU5Y/view"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc in Computer Science and Engineering",
+      "institution": "Premier University, Chittagong",
+      "duration": "2021 - 2025",
+      "cgpa": "3.42",
+      "status": "Thesis Ongoing",
+      "relevantCoursework": [
+        "Data Structures",
+        "Algorithms",
+        "Object Oriented Programming",
+        "Database Systems",
+        "Software Engineering",
+        "Machine Learning",
+        "Neural Networks",
+        "Computer Networks",
+        "Operating Systems"
+      ]
+    },
+    {
+      "degree": "Higher Secondary Certificate (Science)",
+      "institution": "Hazera Taju Degree College",
+      "duration": "2017 - 2019",
+      "gpa": "4.00"
+    }
+  ],
+  "leadership": [
+    {
+      "position": "President",
+      "organization": "Premier University Computer Club",
+      "duration": "Fall 2025",
+      "responsibilities": [
+        "Led technical initiatives and workshops.",
+        "Managed technical events.",
+        "Mentored junior members.",
+        "Coordinated developer community activities."
+      ]
+    },
+    {
+      "position": "Vice President",
+      "organization": "Premier University Computer Club",
+      "duration": "Spring 2024",
+      "responsibilities": [
+        "Assisted in organizing club activities.",
+        "Supported technical workshops and programs."
+      ]
+    },
+    {
+      "position": "Vice Chair",
+      "organization": "IEEE Computer Society, Premier University Student Branch Chapter",
+      "duration": "Ex-Com 2025",
+      "responsibilities": [
+        "Organized technical seminars and collaborative programs.",
+        "Strengthened leadership and communication initiatives."
+      ]
+    }
+  ],
+  "coreCompetencies": [
+    "Full Stack Development",
+    "REST API Development",
+    "Backend Engineering",
+    "ERP Development",
+    "AI-integrated Systems",
+    "Automation",
+    "Problem Solving",
+    "Team Collaboration",
+    "Leadership",
+    "Communication",
+    "Scalable System Design"
+  ]
+}

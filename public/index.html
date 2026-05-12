@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Architect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🚀 AI Resume Architect</div>
+        <button id="saveProfileBtn" class="btn-secondary">💾 Save Profile DB</button>
+    </header>
+
+    <main class="container">
+        <section class="panel inputs-panel">
+            <h2>Inputs</h2>
+            
+            <div class="input-group">
+                <label>Job Description</label>
+                <textarea id="jobDescription" placeholder="Paste the target job description here..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Base LaTeX Template</label>
+                <textarea id="baseLatex" placeholder="Paste your raw LaTeX resume template here..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Profile Database (JSON)</label>
+                <textarea id="profileJson" class="code-editor"></textarea>
+            </div>
+        </section>
+
+        <section class="panel outputs-panel">
+            <h2>Generators & Outputs</h2>
+
+            <div class="action-bar">
+                <button id="btnResume" class="btn-primary" onclick="generate('resume')">📄 Generate LaTeX Resume</button>
+                <button id="btnCover" class="btn-primary" onclick="generate('cover-letter')">✉️ Generate Cover Letter</button>
+                <button id="btnEmail" class="btn-primary" onclick="generate('email')">📧 Generate Email</button>
+            </div>
+
+            <div class="output-group">
+                <label>Generated LaTeX Resume</label>
+                <textarea id="outResume" class="code-editor output-box" placeholder="Your tailored LaTeX code will appear here..."></textarea>
+            </div>
+
+            <div class="output-group">
+                <label>Generated Cover Letter</label>
+                <textarea id="outCover" class="output-box" placeholder="Your tailored cover letter will appear here..."></textarea>
+            </div>
+
+            <div class="output-group">
+                <label>Generated Email</label>
+                <textarea id="outEmail" class="output-box" placeholder="Your recruiter-ready email will appear here..."></textarea>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
